@@ -1,0 +1,20 @@
+{
+  "name": "prometheus_client",
+  "package": "prometheus-client",
+  "version": "1.0.0",
+  "title": "مكتبة prometheus_client — مقاييس المراقبة للغة APL",
+  "description": "مقاييس المراقبة. كلمات عربية للغة APL تلف حزمة prometheus_client.",
+  "entry": "prometheus_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prometheus-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prometheus_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prometheus_client"
+}
