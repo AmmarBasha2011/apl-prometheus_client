@@ -24,7 +24,7 @@ pip install prometheus-client
 
 ## الكلمات اللي بتضيفها
 
-**169 عنصراً عربياً** (الدوال: 151، الثوابت: 18).
+**166 عنصراً عربياً** (الدوال: 148، الثوابت: 18).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -42,9 +42,6 @@ pip install prometheus-client
 | `بروميثيوس_بلاتفورم_كوليكتور_بلاتفورم_كوليكتور_كوليكت` | `prometheus_client.platform_collector.PlatformCollector.collect` | دالة |
 | `بروميثيوس_جك_كوليكتور_GC_كوليكتور` | `prometheus_client.gc_collector.GCCollector` | دالة |
 | `بروميثيوس_جك_كوليكتور_GC_كوليكتور_كوليكت` | `prometheus_client.gc_collector.GCCollector.collect` | دالة |
-| `بروميثيوس_دجانجو_يكسبوسيتيون_بروميثيوس_دجانجو_عرض` | `prometheus_client.django.exposition.PrometheusDjangoView` | دالة |
-| `بروميثيوس_دجانجو_يكسبوسيتيون_بروميثيوس_دجانجو_عرض_جلب` | `prometheus_client.django.exposition.PrometheusDjangoView.get` | دالة |
-| `بروميثيوس_دجانجو_يكسبوسيتيون_بروميثيوس_دجانجو_عرض_خيارات` | `prometheus_client.django.exposition.PrometheusDjangoView.options` | دالة |
 | `بروميثيوس_ريجيستري_دوبليكات_تيميسيريس` | `prometheus_client.registry.DuplicateTimeseries` | دالة |
 | `بروميثيوس_ريجيستري_ريستريكتيد_ريجيستري` | `prometheus_client.registry.RestrictedRegistry` | دالة |
 | `بروميثيوس_ريجيستري_ريستريكتيد_ريجيستري_كوليكت` | `prometheus_client.registry.RestrictedRegistry.collect` | دالة |
